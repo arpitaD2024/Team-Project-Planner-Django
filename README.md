@@ -15,8 +15,8 @@ This project is submitted as part of the **Backend Software Development Engineer
 | Detail | Information |
 |---|---|
 | Candidate | Arpita Das |
-| Programme | B.Tech — Computer Science and Data Science (CSDS) |
-| Batch | 311 |
+| SAP ID | 70112300016 |
+| Programme | B.Tech — Computer Science and Data Science (CSDS) - 311|
 | Institution | Mukesh Patel School of Technology Management & Engineering (MPSTME) |
 | University | NMIMS University |
 
