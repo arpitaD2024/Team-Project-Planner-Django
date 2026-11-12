@@ -2,11 +2,25 @@
 
 ## 1. Overview
 
-The Team Project Planner is a Django-based backend application for managing users, teams, project boards, and tasks.
+The Team Project Planner is a Django-based backend application designed to manage users, teams, project boards, and tasks.
 
-The application provides operations to create and manage users, organize them into teams, create project boards, assign tasks, track task progress, close completed boards, and export board details.
+It supports the complete project workflow, including user and team management, board creation, task assignment, progress tracking, board closure, and data export.
 
-The implementation extends the supplied `UserBase`, `TeamBase`, and `ProjectBoardBase` classes with concrete Python service classes. Django exposes these operations through HTTP API endpoints, while local JSON file storage maintains application data.
+The application extends the supplied `UserBase`, `TeamBase`, and `ProjectBoardBase` classes through concrete Python service implementations. Django exposes these operations through HTTP API endpoints, while local JSON files provide persistent data storage.
+
+### Assessment Submission Details
+
+This project is submitted as part of the **Backend Software Development Engineer (SDE) Technical Assessment** for **FactWise Tech Pvt. Ltd.**
+
+| Detail | Information |
+|---|---|
+| Candidate | Arpita Das |
+| Programme | B.Tech — Computer Science and Data Science (CSDS) |
+| Batch | 311 |
+| Institution | Mukesh Patel School of Technology Management & Engineering (MPSTME) |
+| University | NMIMS University |
+
+---
 
 ## 2. Key Features
 
@@ -74,23 +88,24 @@ classDiagram
         +update()
     }
 
-    UserBase <|-- UserService
-    TeamBase <|-- TeamService
-    ProjectBoardBase <|-- ProjectBoardService
-
-    UserService --> JsonStore
-    TeamService --> JsonStore
-    ProjectBoardService --> JsonStore
-
-    class DjangoAPI {
+    class DjangoViews {
         <<Django views module>>
+        +api_index()
         +api()
         +_dispatch()
     }
 
-    DjangoAPI --> UserService
-    DjangoAPI --> TeamService
-    DjangoAPI --> ProjectBoardService
+    UserBase <|-- UserService
+    TeamBase <|-- TeamService
+    ProjectBoardBase <|-- ProjectBoardService
+
+    DjangoViews --> UserService
+    DjangoViews --> TeamService
+    DjangoViews --> ProjectBoardService
+
+    UserService --> JsonStore
+    TeamService --> JsonStore
+    ProjectBoardService --> JsonStore
 ```
 
 ### Request Flow
