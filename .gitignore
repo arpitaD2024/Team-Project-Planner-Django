@@ -1,0 +1,30 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Django-generated files
+db.sqlite3
+*.log
+
+# Generated application data
+db/*.json
+out/*
+!out/.gitkeep
+
+# Environment and secrets
+.env
+.env.*
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Git history (not tracked by Git; useful when making a ZIP)
+.git/
