@@ -8,19 +8,6 @@ It supports the complete project workflow, including user and team management, b
 
 The application extends the supplied `UserBase`, `TeamBase`, and `ProjectBoardBase` classes through concrete Python service implementations. Django exposes these operations through HTTP API endpoints, while local JSON files provide persistent data storage.
 
-### Assessment Submission Details
-
-This project is submitted as part of the **Backend Software Development Engineer (SDE) Technical Assessment** for **FactWise Tech Pvt. Ltd.**
-
-| Detail | Information |
-|---|---|
-| Name | Arpita Das |
-| Programme | B.Tech — Computer Science and Data Science (CSDS) - 311|
-| Institution | Mukesh Patel School of Technology Management & Engineering (MPSTME) |
-| University | NMIMS University |
-
----
-
 ## 2. Key Features
 
 - **User Management:** Create, list, describe, and update users.
